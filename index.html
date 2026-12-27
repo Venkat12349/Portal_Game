@@ -8,7 +8,10 @@
 </head>
 <body style="margin:0; background:#111; color:#fff; font-family:sans-serif;">
   <p id="status" style="position:fixed; top:8px; left:12px; margin:0;">Loading model...</p>
-  <model-viewer src="RobotRun.glb" alt="Running robot" camera-controls auto-rotate autoplay
+  <model-viewer src="RobotRun.glb" alt="Running robot" camera-controls autoplay
+                camera-target="0m 1.4m 0m" camera-orbit="0deg 75deg 11m" min-camera-orbit="auto auto 4m" max-camera-orbit="auto auto 60m"
+                animation-name="Run"
+                field-of-view="40deg"
                 style="display:block; width:100vw; height:100vh;"></model-viewer>
   <script>
     const viewer = document.querySelector("model-viewer");
